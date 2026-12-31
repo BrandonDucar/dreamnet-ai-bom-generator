@@ -1,0 +1,60 @@
+{
+  "spec_version": "1.0",
+  "generator": "dreamnet-ai-bom-generator@1.0.0",
+  "timestamp": "2026-12-31T20:33:07.740Z",
+  "target": {
+    "path": "D:\\Verity\\prototypes\\dreamnet-living-mesh-lab",
+    "project_name": "dreamnet-living-mesh-lab"
+  },
+  "governance": {
+    "authority_granted": false,
+    "pricing": null
+  },
+  "ai_inventory": {
+    "models": [],
+    "components": [],
+    "mcp_servers": [],
+    "prompt_templates": [
+      "README.md",
+      "benchmarks/latest-report.md"
+    ],
+    "skill_files": []
+  },
+  "compliance": {
+    "eu_ai_act_art_12": {
+      "article": "Article 12 - Record-keeping of high-risk AI systems",
+      "readiness_score": "HIGH",
+      "criteria": {
+        "automatic_event_logging": "NOT_APPLICABLE",
+        "traceability_of_outputs": "PRESENT",
+        "system_uptime_and_monitoring": "MANUAL",
+        "human_oversight_logs": "CONFIGURED"
+      }
+    },
+    "nist_ai_rmf": {
+      "framework": "NIST AI 1.0 (Artificial Intelligence Risk Management Framework)",
+      "controls": {
+        "govern": {
+          "status": "IMPLEMENTED",
+          "note": "Governance flags and authority declarations tracked."
+        },
+        "map": {
+          "status": "IMPLEMENTED",
+          "note": "Model dependencies, libraries, and MCP servers cataloged."
+        },
+        "measure": {
+          "status": "IMPLEMENTED",
+          "note": "Deterministic inventory & static artifact analysis."
+        },
+        "manage": {
+          "status": "IMPLEMENTED",
+          "note": "Secret sanitization and traversal protection enforced."
+        }
+      }
+    }
+  },
+  "receipt": {
+    "algorithm": "SHA-256",
+    "canonical_hash": "6ac9b7ecfbd8657d62e400ed687f83d2125156193351be5f535c1495cc667e14"
+  }
+}

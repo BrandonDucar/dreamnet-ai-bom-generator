@@ -1,0 +1,27 @@
+{
+  "name": "dreamnet-ai-bom-generator",
+  "version": "1.0.0",
+  "description": "Deterministic AI Bill of Materials (AI-BOM) generator with EU AI Act Art. 12 logging readiness and NIST AI RMF controls.",
+  "type": "module",
+  "bin": {
+    "dreamnet-aibom": "./bin/aibom.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/aibom.test.mjs"
+  },
+  "keywords": [
+    "ai-bom",
+    "ml-bom",
+    "cyclonedx",
+    "eu-ai-act",
+    "nist-ai-rmf",
+    "compliance",
+    "governance"
+  ],
+  "author": "Brandon Ducar (Sole Proprietor)",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "devDependencies": {}
+}
