@@ -85,7 +85,7 @@ test('5. Detects skill files and prompt templates', () => {
 test('6. Blocks path traversal attempts', () => {
   const fixture = createFixture({ 'index.js': 'hello' });
   assert.throws(() => {
-    walkDirectory(path.join(fixture, '..', '..'));
+    walkDirectory(path.join(fixture, '..', '..'), fixture);
   }, /Path traversal attempt blocked/);
   fs.rmSync(fixture, { recursive: true, force: true });
 });
